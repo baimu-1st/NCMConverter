@@ -1,0 +1,5 @@
+pycryptodome>=3.18.0
+mutagen>=1.47.0
+pydub>=0.25.1
+# Python 3.13+ 移除了标准库 audioop，pydub 硬依赖它，需用兼容层补回
+audioop-lts>=0.2.0
